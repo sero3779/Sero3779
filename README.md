@@ -3,7 +3,8 @@
 - Hongik Univ. 컴퓨터공학과 졸업
 
 **경력**
-- ex) PIXO iOS Dev
+- 前) PIXO iOS Dev
+- 現) KNOC IT Dept
 
 **동아리**
 - Yapp 21기 [Pump앱](https://github.com/YAPP-Github/21st-ALL-Rounder-Team-1-iOS) iOS파트 개발
