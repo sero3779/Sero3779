@@ -4,7 +4,7 @@
 
 **경력**
 - 前) PIXO iOS Dev
-- 現) KNOC IT Dept
+- 現) KNOC AI Policy Team
 
 **동아리**
 - Yapp 21기 [Pump앱](https://github.com/YAPP-Github/21st-ALL-Rounder-Team-1-iOS) iOS
